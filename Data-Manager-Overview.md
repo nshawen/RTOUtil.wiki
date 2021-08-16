@@ -1,0 +1,5 @@
+This data manager package focuses on two main components of analysis pipelines for wearables in healthcare:
+* A hierarchy (Participant -> Session -> Event -> ...) describing the provenance of data/metadata. Project-relevant data objects can be found in objects of any level in the hierarchy. Additional data objects can be used for signal processing steps (filtering, etc.)
+* A structured library of features, used to condense the raw information for use in statistical modeling or reporting. Features can be easily be incorporated into a project and aggregated at any levels of the project hierarchy. Custom feature classes can be easily incorporated and designed to only be computed from appropriate data sources.
+
+This package is not designed to provide production-level, fast pipelines. Rather, it is intended to serve as a flexible tool for developing custom research pipelines with minimal upfront work, especially for novice Python programmers.
